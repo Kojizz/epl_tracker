@@ -7,3 +7,4 @@
 | 2026-12-01 | L3 | Зафиксированы ADR-0001 (стек и версии), ADR-0002 (аннотации), ADR-0003 (CI), `ASSUMPTIONS.md`. |
 | 2026-12-01 | L1 | Уточнены имена модулей Testcontainers 2.x и пакет `AutoConfigureMockMvc` в Boot 4; добавлены контрольные суммы Maven Wrapper; исправлен YAML CI. |
 | 2026-12-01 | L3 | Подготовлен отчёт ревью `docs/reviews/00-bootstrap.md` с фактическими результатами тестов. |
+| 2026-12-01 | L1 | CI: `mvnw` получил бит исполнения (падал `Permission denied`); Dependency-Check переведён в скелет, потому что версия 13.0.0 требует NVD API key. |
