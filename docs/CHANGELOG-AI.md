@@ -8,3 +8,4 @@
 | 2026-12-01 | L1 | Уточнены имена модулей Testcontainers 2.x и пакет `AutoConfigureMockMvc` в Boot 4; добавлены контрольные суммы Maven Wrapper; исправлен YAML CI. |
 | 2026-12-01 | L3 | Подготовлен отчёт ревью `docs/reviews/00-bootstrap.md` с фактическими результатами тестов. |
 | 2026-12-01 | L1 | CI: `mvnw` получил бит исполнения (падал `Permission denied`); Dependency-Check переведён в скелет, потому что версия 13.0.0 требует NVD API key. |
+| 2026-12-01 | L1 | CI: добавлены `concurrency` с отменой устаревших запусков, таймауты job'ов, `-ntp`, фиксированный `ubuntu-24.04`, retention артефакта 7 дней; убран лишний `setup-java` из job-заглушки. |
