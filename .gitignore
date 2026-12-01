@@ -1,0 +1,27 @@
+# По умолчанию игнорируем всё содержимое домашней папки.
+# В репозиторий попадают только явно перечисленные ниже файлы проекта.
+/*
+
+!/.gitignore
+!/.env.example
+!/README.md
+!/pom.xml
+!/mvnw
+!/mvnw.cmd
+!/.mvn/
+!/.github/
+!/docs/
+!/src/
+!/docker-compose.yml
+
+# Секреты и локальные артефакты
+.env
+*.env
+!/.env.example
+target/
+node_modules/
+.idea/
+*.iml
+*.log
+*.hprof
+.DS_Store
