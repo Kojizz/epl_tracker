@@ -1,0 +1,11 @@
+{
+    "get":  "status",
+    "results":  0,
+    "plan":  "Free",
+    "active":  true,
+    "ends":  "2027-12-01T00:00:00+00:00",
+    "requests":  {
+                     "current":  1,
+                     "limit_day":  100
+                 }
+}
